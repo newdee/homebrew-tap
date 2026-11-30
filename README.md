@@ -79,19 +79,31 @@ Both follow smep's latest release on their own, the way keepane's formula does.
 macOS and Linux: the same Unix commands everywhere (`ut`), a command history
 you can search as you type, pictures and markdown in the terminal.
 
+On macOS (Apple Silicon and Intel), the cask:
+
 ```sh
-brew install newdee/tap/unifyterm
-unifyterm
+brew install --cask newdee/tap/unifyterm
 ```
 
-macOS (Apple Silicon and Intel) and Linux x86_64, from the release's own builds.
-The formula installs the `unifyterm` and `ut` commands; on macOS it keeps
-`UnifyTerm.app` in its own folder too (`brew info unifyterm` says how to put it
-in the Dock). On Linux the window needs Vulkan and xkbcommon from the system
-(on Debian and Ubuntu: `mesa-vulkan-drivers libxkbcommon-x11-0`). The builds are
-not signed yet. `brew upgrade unifyterm` takes a new version.
+It puts `UnifyTerm.app` in `/Applications`, where each upgrade puts the new one
+in its place, so it keeps its place in the Dock; `unifyterm` and `ut` go on the
+PATH. Installed before with the formula? Move once (settings and history stay):
+`brew uninstall unifyterm`, then the line above, then put UnifyTerm in the Dock
+again from `/Applications`.
 
-The formula follows UnifyTerm's latest release on its own, the way keepane's does.
+On Linux x86_64, the formula:
+
+```sh
+brew install newdee/tap/unifyterm
+```
+
+On Linux the window needs Vulkan and xkbcommon from the system (on Debian and
+Ubuntu: `mesa-vulkan-drivers libxkbcommon-x11-0`). The macOS builds are signed
+but not notarized yet: the app may be checked once when first opened. `brew
+upgrade unifyterm` takes a new version.
+
+The cask and the formula follow UnifyTerm's latest release on their own, the way
+keepane's does.
 
 ---
 Homebrew 6 起，第三方源要先信任才能用。第一次从这个源安装之前，运行一次：
