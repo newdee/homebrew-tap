@@ -12,19 +12,19 @@ class Unifyterm < Formula
   # in step with it (the version in each url and the sha256 after it).
   on_macos do
     on_arm do
-      url "https://github.com/newdee/unifyterm/releases/download/v0.19.0/unifyterm-v0.19.0-macos-aarch64.tar.gz"
-      sha256 "e4cfcd9ac27f2d882bab027b3498b8857185885ef4c359be63e67c3a3c7f3f7c"
+      url "https://github.com/newdee/unifyterm/releases/download/v0.19.1/unifyterm-v0.19.1-macos-aarch64.tar.gz"
+      sha256 "a3145407c29a6d193c8ed573ab41019a59579a33048e9a0f76588669b26f686e"
     end
     on_intel do
-      url "https://github.com/newdee/unifyterm/releases/download/v0.19.0/unifyterm-v0.19.0-macos-x86_64.tar.gz"
-      sha256 "33765b6fc8bf6619b065c6c56245cf790eac7711eda2b1517faa01d5869b4102"
+      url "https://github.com/newdee/unifyterm/releases/download/v0.19.1/unifyterm-v0.19.1-macos-x86_64.tar.gz"
+      sha256 "c9208d6aafd7813e5f84ec3d2c5f93e3c07004d2503c3822e67330df689e9443"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/newdee/unifyterm/releases/download/v0.19.0/unifyterm-v0.19.0-linux-x86_64.tar.gz"
-      sha256 "dc3c60e99106bac558a6149116ff17a9c9d0b2961e4321ec0db8860b1155092f"
+      url "https://github.com/newdee/unifyterm/releases/download/v0.19.1/unifyterm-v0.19.1-linux-x86_64.tar.gz"
+      sha256 "c758322478b19fd60baabebc2f299bea954a6e035b1fd83b4c7c36bd41c2384b"
     end
   end
 
