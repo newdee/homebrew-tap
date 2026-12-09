@@ -12,19 +12,19 @@ class Keepane < Formula
   # in step with it (the version in each url and the sha256 after it).
   on_macos do
     on_arm do
-      url "https://github.com/newdee/keepane/releases/download/v1.10.0/keepane-v1.10.0-macos-aarch64.tar.gz"
-      sha256 "a0c9cedcb8a94696292b3b1cf9284167dab25faf1b353f380a5a55d718248823"
+      url "https://github.com/newdee/keepane/releases/download/v1.10.1/keepane-v1.10.1-macos-aarch64.tar.gz"
+      sha256 "f90fa9b70d5ac82e3e413da9f4d1a01ae7aa7790b633cb4f489af6d0c1265805"
     end
     on_intel do
-      url "https://github.com/newdee/keepane/releases/download/v1.10.0/keepane-v1.10.0-macos-x86_64.tar.gz"
-      sha256 "76aca529da04ba253e16cd65c1d2a8f9b7ceaf67f31077c18019a507c632bec1"
+      url "https://github.com/newdee/keepane/releases/download/v1.10.1/keepane-v1.10.1-macos-x86_64.tar.gz"
+      sha256 "3c207fdc537e24826ff0d34b7a959b99bd08cae16e2db93929da743ea54e6fbb"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/newdee/keepane/releases/download/v1.10.0/keepane-v1.10.0-linux-x86_64.tar.gz"
-      sha256 "5f63e65d59cf740fb2efbfc3730ac964a6b42375834d24202258c68a3a722206"
+      url "https://github.com/newdee/keepane/releases/download/v1.10.1/keepane-v1.10.1-linux-x86_64.tar.gz"
+      sha256 "d68104ea94a220736d5ee11b25df962e97a7239acc03d9b019074b73fd5d7d3e"
     end
   end
 
