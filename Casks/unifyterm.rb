@@ -3,9 +3,9 @@ cask "unifyterm" do
 
   # The release's own disk images; scripts/bump-unifyterm.sh keeps the version
   # and the two sha256 in step with the latest release.
-  version "0.42.0"
-  sha256 arm:   "107a5bee15dc2a93a3777daecf51a66dd9362c8a8f8d0167fc0e3b0c1ba57bfa",
-         intel: "3fff6672893405721a9a96fee8a422b125c24fe436d442d55f28012134858bf5"
+  version "0.43.0"
+  sha256 arm:   "cfd2ad69e4f6a3a0c07393790094aceb6ebe4c759aa6483650393256b6f2f360",
+         intel: "3f1e42177f00468efcbbbd45a56af772dbbc0a9297b2eccb4426cbdb06a45330"
 
   url "https://github.com/newdee/unifyterm/releases/download/v#{version}/unifyterm-#{version}-macos-#{arch}.dmg"
   name "UnifyTerm"
