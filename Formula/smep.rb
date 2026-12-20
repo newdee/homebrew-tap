@@ -19,12 +19,12 @@ class Smep < Formula
   # `cargo install smep` or the release tarball.
   on_macos do
     on_arm do
-      url "https://github.com/newdee/smep/releases/download/v0.1.21/smep-v0.1.21-macos-universal.tar.gz"
-      sha256 "21d30ef0a88919e2926d948c1c9a103143a195363750b32fb5e8a05ce9a7879f"
+      url "https://github.com/newdee/smep/releases/download/v0.1.22/smep-v0.1.22-macos-universal.tar.gz"
+      sha256 "e27bcf2d4fde9ae30ac9ae25259ef147a82e68382b21e0d2c1372f3dfcb70db7"
     end
     on_intel do
-      url "https://github.com/newdee/smep/releases/download/v0.1.21/smep-v0.1.21-macos-universal.tar.gz"
-      sha256 "21d30ef0a88919e2926d948c1c9a103143a195363750b32fb5e8a05ce9a7879f"
+      url "https://github.com/newdee/smep/releases/download/v0.1.22/smep-v0.1.22-macos-universal.tar.gz"
+      sha256 "e27bcf2d4fde9ae30ac9ae25259ef147a82e68382b21e0d2c1372f3dfcb70db7"
     end
   end
 

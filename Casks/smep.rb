@@ -1,6 +1,6 @@
 cask "smep" do
-  version "0.1.21"
-  sha256 "2a2652c952115532eb63e0a5943e5861bb8e15adfaf3bd6e4bc890d4f79601e2"
+  version "0.1.22"
+  sha256 "a6a4ece087274082a0803c4b71e1dd958afc08d309fee4107ee90553a4f23a80"
 
   url "https://github.com/newdee/smep/releases/download/v#{version}/smep-v#{version}-macos-universal.zip"
   name "smep"
