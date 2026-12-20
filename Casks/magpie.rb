@@ -1,6 +1,6 @@
 cask "magpie" do
-  version "0.6.19"
-  sha256 "c062250472e2d7374d92fa7fe465c7e9554c06939eec6068b406f4a3b2b5eb75"
+  version "0.6.20"
+  sha256 "024724b39b89a7fd09b5a10771081fd2cfc80ba0304589cf670902d2bebcb507"
 
   url "https://github.com/newdee/magpie/releases/download/v#{version}/magpie_#{version}_aarch64.dmg"
   name "magpie"
